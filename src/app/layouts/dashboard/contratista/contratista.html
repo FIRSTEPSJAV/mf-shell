@@ -1,0 +1,63 @@
+<main class="flex bg-gray-100 min-h-screen ">
+  <div class="h-[100vh] bg-white w-72 p-5 shadow-sm border border-gray-200 fixed">
+    <img class="w-40 h-10" src="/logo.svg" alt="Logo" />
+    <div class="w-full flex-col mt-10">
+      <a class="bg-emerald-500 flex py-3 px-5 text-white rounded-lg gap-2" href="#">
+        <lucide-angular [img]="DashboardIcon" class="size-5"></lucide-angular>
+        Dashboard
+      </a>
+
+      <a class="flex mt-3 py-3 px-5 rounded-lg gap-2 text-gray-500 hover:text-white hover:bg-emerald-500 transition-all duration-300" href="/dashboard-contratista/manage-projects">
+        <lucide-angular [img]="ProjectIcon" class="size-5"></lucide-angular>
+        Projects
+      </a>
+
+      <a class="flex mt-3 py-3 px-5 rounded-lg gap-2 text-gray-500 hover:text-white hover:bg-emerald-500 transition-all duration-300" href="/dashboard-contratista/manage-applicants">
+        <lucide-angular [img]="ApplicantsIcon" class="size-5"></lucide-angular>
+        Applicants
+      </a>
+
+      <a class="flex mt-3 py-3 px-5 rounded-lg gap-2 text-gray-500 hover:text-white hover:bg-emerald-500 transition-all duration-300" href="#">
+        <lucide-angular [img]="ProfileIcon" class="size-5"></lucide-angular>
+        Profile
+      </a>
+
+      <a class="flex mt-3 py-3 px-5 rounded-lg gap-2 text-gray-500 hover:text-white hover:bg-emerald-500 transition-all duration-300" href="#">
+        <lucide-angular [img]="PasswordIcon" class="size-5"></lucide-angular>
+        Change Password
+      </a>
+
+      <a class="flex mt-3 py-3 px-5 rounded-lg gap-2 text-gray-500 hover:text-white hover:bg-emerald-500 transition-all duration-300" href="#">
+        <lucide-angular [img]="LogoutIcon" class="size-5"></lucide-angular>
+        Logout
+      </a>
+
+      <a class="flex mt-3 py-3 px-5 rounded-lg gap-2 text-gray-500 hover:text-white hover:bg-emerald-500 transition-all duration-300" href="#">
+        <lucide-angular [img]="PlansIcon" class="size-5"></lucide-angular>
+        Plans
+      </a>
+    </div>
+  </div>
+  <div class="w-full sm:ml-72">
+    <header class="py-4 px-30 border-b border-b-gray-200 shadow-sm w-full bg-white flex justify-between">
+      <label class="input">
+        <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <g
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            stroke-width="2.5"
+            fill="none"
+            stroke="currentColor"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </g>
+        </svg>
+        <input type="search" required placeholder="Search" />
+      </label>
+    </header>
+    <div class="px-30 py-12">
+      <router-outlet />
+    </div>
+  </div>
+</main>
