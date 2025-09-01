@@ -3,8 +3,14 @@ import { Routes } from '@angular/router';
 import { MainLayout } from './layouts/main-layout/main-layout';
 import { Contratista } from './layouts/dashboard/contratista/contratista';
 import { Generic } from './layouts/dashboard/generic/generic';
+import { Home } from './home/home';
+import { Freelancer } from './layouts/dashboard/freelancer/freelancer';
 
 export const routes: Routes = [
+  {
+    path: '',
+    component: Home,
+  },
   {
     path: '',
     component: MainLayout, // El layout
@@ -43,6 +49,27 @@ export const routes: Routes = [
         path: 'manage-applicants',
         loadComponent: () =>
           loadRemoteModule('mf_projects', './Applicants').then((m) => m.Applicants),
+      },
+      {
+        path: 'freelancers',
+        loadComponent: () =>
+          loadRemoteModule('mf_projects', './Freelancers').then((m) => m.Freelancers),
+      },
+      {
+        path: 'chat',
+        loadComponent: () =>
+          loadRemoteModule('mf_chat', './ChatContratista').then((m) => m.ChatContratista),
+      },
+    ],
+  },
+  {
+    path: 'dashboard-freelancer',
+    component: Freelancer, // El layout
+    children: [
+      {
+        path: 'create-project',
+        loadComponent: () =>
+          loadRemoteModule('mf_projects', './CreateProject').then((m) => m.CreateProject),
       },
     ],
   },

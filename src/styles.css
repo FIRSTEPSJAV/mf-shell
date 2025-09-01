@@ -1,3 +1,18 @@
 /* You can add global styles to this file, and also import other style files */
 @import "tailwindcss";
 @plugin "daisyui";
+
+
+.contenedorhome{
+    
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 95%;
+}
+
+.bg-home-banner {
+  background-image: url('../public/bg-home-banner.jpg'); /* Ruta de la imagen */
+  background-size: cover; /* Hace que la imagen cubra todo el contenedor */
+  background-position: center; /* Centra la imagen */
+  background-repeat: no-repeat; /* Evita que se repita */
+}

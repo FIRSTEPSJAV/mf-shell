@@ -1,0 +1,40 @@
+<main>
+  <div class="bg-home-banner relative">
+    <div class="contenedorhome w-full">
+      <app-header-home></app-header-home>
+    </div>
+
+    <div class="contenedorhome py-30">
+      <div class="w-1/2">
+        <h1 class="text-4xl font-semibold text-white w-2/3 leading-relaxed">Freelance Services For Your Business</h1>
+        <div class="bg-white px-5 py-3 rounded-lg mt-5">
+          <form class="grid grid-cols-4 gap-2" action="">
+            <label class="input col-span-2">
+              <lucide-angular [img]="SearchIcon" class="text-gray-500 size-5"></lucide-angular>
+              <input class="" type="search" required placeholder="What are you looking for?" />
+            </label>
+            <select class="select  text-xs">
+              <option disabled selected>Categorie</option>
+              <option>Crimson</option>
+              <option>Amber</option>
+              <option>Velvet</option>
+            </select>
+            <button class="btn bg-emerald-500 text-white border border-emerald-500">Search</button>
+          </form>
+        </div>
+        <div class="text-sm mt-10">
+          <p class="text-white">Popular searches</p>
+          <div class="flex items-center gap-2 mt-4">
+            <a href="#" class="bg-white/10 rounded-full text-white px-3 py-1 hover:bg-emerald-500">Designer</a>
+            <a href="#" class="bg-white/10 rounded-full text-white px-3 py-1 hover:bg-emerald-500">Developer</a>
+            <a href="#" class="bg-white/10 rounded-full text-white px-3 py-1 hover:bg-emerald-500">Web</a>
+            <a href="#" class="bg-white/10 rounded-full text-white px-3 py-1 hover:bg-emerald-500">IOS</a>
+            <a href="#" class="bg-white/10 rounded-full text-white px-3 py-1 hover:bg-emerald-500">Adminstrator</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <img class="absolute bottom-0 right-0 w-120 h-130 " src="/person-home-banner.png" alt="Person Banner">
+  </div>
+</main>

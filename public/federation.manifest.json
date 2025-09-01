@@ -1,3 +1,4 @@
 {
-  "mf_projects": "http://localhost:4202/remoteEntry.json"
+  "mf_projects": "http://localhost:4202/remoteEntry.json",
+  "mf_chat": "http://localhost:4204/remoteEntry.json"
 }
