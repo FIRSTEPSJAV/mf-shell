@@ -18,8 +18,8 @@ function loadRemoteStyles(url: string) {
 
     // 2. Carga los estilos remotos ANTES del bootstrap
     await loadRemoteStyles('http://localhost:4204/styles.css');
-
     await loadRemoteStyles('http://localhost:4202/styles.css');
+  
 
     // 3. Bootstrap de la app
     await import('./bootstrap');

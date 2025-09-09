@@ -12,6 +12,26 @@ export const routes: Routes = [
     component: Home,
   },
   {
+    path: 'login',
+    loadComponent: () => loadRemoteModule('mf_authentication', './Login').then((m) => m.Login),
+  },
+  {
+    path: 'signup',
+    loadComponent: () => loadRemoteModule('mf_authentication', './Signup').then((m) => m.Signup),
+  },
+  {
+    path: 'reset-password',
+    loadComponent: () => loadRemoteModule('mf_authentication', './ResetPassword').then((m) => m.ResetPassword),
+  },
+  {
+    path: 'forgot-password',
+    loadComponent: () => loadRemoteModule('mf_authentication', './ForgotPassword').then((m) => m.ForgotPassword),
+  },
+  {
+    path: 'confirm-email',
+    loadComponent: () => loadRemoteModule('mf_authentication', './ConfirmEmail').then((m) => m.ConfirmEmail),
+  },
+  {
     path: '',
     component: MainLayout, // El layout
     children: [
