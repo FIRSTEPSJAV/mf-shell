@@ -19,11 +19,11 @@ function loadRemoteStyles(url: string) {
 
     // 2. Carga TODOS los estilos en paralelo
     await Promise.all([
-      loadRemoteStyles('http://localhost:4204/mf_chat/styles-46FMNHZE.css'),
-      loadRemoteStyles('http://localhost:4205/mf_freelancer/styles-ZF6UB5RD.css'),
-      loadRemoteStyles('http://localhost:4203/mf_employer/styles-HLTXZUG2.css'),
-      loadRemoteStyles('http://localhost:4201/mf-authentication/styles-VYHRDZ46.css'),
-      loadRemoteStyles('http://localhost:4202/mf_projects/styles-CIGZZGUI.css'),
+      loadRemoteStyles('http://192.168.0.135/mf-chat/styles-46FMNHZE.css'),
+      loadRemoteStyles('http://192.168.0.135/mf-freelancer/styles-ZF6UB5RD.css'),
+      loadRemoteStyles('http://192.168.0.135/mf-employer/styles-HLTXZUG2.css'),
+      loadRemoteStyles('http://192.168.0.135/mf-authentication/styles-HONIYTLA.css'),
+      loadRemoteStyles('http://192.168.0.135/mf-projects/styles-CIGZZGUI.css'),
     ]);
 
     // 3. Bootstrap de la app
