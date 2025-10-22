@@ -6,7 +6,7 @@ function loadRemoteStyles(url: string) {
     link.rel = 'stylesheet';
     link.href = url;
     link.onload = () => resolve();
-    link.onerror = () => reject();
+    link.onerror = () => reject(`Error cargando estilos: ${url}`);
     document.head.appendChild(link);
   });
 }
@@ -15,11 +15,16 @@ function loadRemoteStyles(url: string) {
   try {
     // 1. Inicializa la federación
     await initFederation('federation.manifest.json');
+    
 
-    // 2. Carga los estilos remotos ANTES del bootstrap
-    await loadRemoteStyles('http://localhost:4204/styles.css');
-    await loadRemoteStyles('http://localhost:4202/styles.css');
-  
+    // 2. Carga TODOS los estilos en paralelo
+    await Promise.all([
+      loadRemoteStyles('http://localhost:4204/mf_chat/styles-46FMNHZE.css'),
+      loadRemoteStyles('http://localhost:4205/mf_freelancer/styles-ZF6UB5RD.css'),
+      loadRemoteStyles('http://localhost:4203/mf_employer/styles-HLTXZUG2.css'),
+      loadRemoteStyles('http://localhost:4201/mf-authentication/styles-VYHRDZ46.css'),
+      loadRemoteStyles('http://localhost:4202/mf_projects/styles-CIGZZGUI.css'),
+    ]);
 
     // 3. Bootstrap de la app
     await import('./bootstrap');

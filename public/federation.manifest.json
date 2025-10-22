@@ -1,5 +1,7 @@
 {
-  "mf_projects": "http://localhost:4202/remoteEntry.json",
-  "mf_chat": "http://localhost:4204/remoteEntry.json",
-  "mf_authentication": "http://localhost:4201/remoteEntry.json"
+  "mf_projects": "http://localhost:4202/mf_projects/remoteEntry.json",
+  "mf_chat": "http://localhost:4204/mf_chat/remoteEntry.json",
+  "mf_authentication": "http://localhost:4201/mf-authentication/remoteEntry.json",
+  "mf_freelancer": "http://localhost:4205/mf_freelancer/remoteEntry.json",
+  "mf_employer": "http://localhost:4203/mf_employer/remoteEntry.json"
 }

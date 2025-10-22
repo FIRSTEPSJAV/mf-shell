@@ -1,11 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterModule, RouterOutlet } from '@angular/router';
-import { Header } from '../../header/header';
 import { BriefcaseBusiness, ChartBarIcon, CircleDollarSign, Key, LayoutDashboard, LogOut, LucideAngularModule, NotebookText, User, Users } from 'lucide-angular';
 
 @Component({
   selector: 'app-contratista',
-  imports: [RouterOutlet, Header, LucideAngularModule, RouterModule],
+  imports: [RouterOutlet, LucideAngularModule, RouterModule],
   templateUrl: './contratista.html',
   styleUrl: './contratista.css',
 })
