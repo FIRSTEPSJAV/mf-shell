@@ -106,6 +106,10 @@ export const routes: Routes = [
         loadComponent: () =>
           loadRemoteModule('mf_chat', './ChatContratista').then((m) => m.ChatContratista),
       },
+      {
+        path: 'chat-ia',
+        loadComponent: () => loadRemoteModule('mf_employer', './ChatIa').then((m) => m.ChatIa),
+      },
     ],
   },
   {
