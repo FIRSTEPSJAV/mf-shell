@@ -40,7 +40,6 @@ export class Freelancer {
       { name: 'Dashboard', icon: this.DashboardIcon, route: '/dashboard' },
       { name: 'Mis Postulados', icon: this.ApplicantsIcon, route: '/my-applications' },
       { name: 'Mis Proyectos', icon: this.ProjectIcon, route: '/projects-working' },
-      { name: 'Mis Empleadores', icon: this.FreelancersIcon, route: '/employers' },
       { name: 'Perfil', icon: this.ProfileIcon, route: '/profile' },
       { name: 'Chat', icon: this.ChatIcon, route: '/chat' },
       // Para logout puedes dejar route vacío y manejar click

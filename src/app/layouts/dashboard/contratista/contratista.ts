@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterModule, RouterOutlet } from '@angular/router';
-import { BriefcaseBusiness, ChartBarIcon, CircleDollarSign, Key, LayoutDashboard, LogOut, LucideAngularModule, NotebookText, User, Users } from 'lucide-angular';
+import { Bot, BriefcaseBusiness, ChartBarIcon, CircleDollarSign, Key, LayoutDashboard, LogOut, LucideAngularModule, NotebookText, User, Users } from 'lucide-angular';
 
 @Component({
   selector: 'app-contratista',
@@ -11,7 +11,7 @@ import { BriefcaseBusiness, ChartBarIcon, CircleDollarSign, Key, LayoutDashboard
 export class Contratista {
   readonly DashboardIcon = LayoutDashboard;
   readonly ProjectIcon = NotebookText;
-  readonly ProfileIcon = User;
+  readonly ProfileIcon = Bot;
   readonly ApplicantsIcon = Users;
   readonly PasswordIcon = Key;
   readonly LogoutIcon = LogOut;
