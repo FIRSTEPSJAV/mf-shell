@@ -1,7 +1,7 @@
 {
-  "mf_projects": "http://192.168.0.135/mf-projects/remoteEntry.json",
-  "mf_chat": "http://192.168.0.135/mf-chat/remoteEntry.json",
-  "mf_authentication": "http://192.168.0.135/mf-authentication/remoteEntry.json",
-  "mf_freelancer": "http://192.168.0.135/mf-freelancer/remoteEntry.json",
-  "mf_employer": "http://192.168.0.135/mf-employer/remoteEntry.json"
+  "mf_projects": "http://firstepscol.com/mf-projects/remoteEntry.json",
+  "mf_chat": "http://firstepscol.com/mf-chat/remoteEntry.json",
+  "mf_authentication": "http://firstepscol.com/mf-authentication/remoteEntry.json",
+  "mf_freelancer": "http://firstepscol.com/mf-freelancer/remoteEntry.json",
+  "mf_employer": "http://firstepscol.com/mf-employer/remoteEntry.json"
 }
