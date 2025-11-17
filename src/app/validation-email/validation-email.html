@@ -1,0 +1,45 @@
+<main class="contenedor">
+  <!-- Loader mientras se valida -->
+  <div *ngIf="isLoading" class="flex flex-col items-center justify-center my-10 p-6">
+    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-emerald-500 mb-4"></div>
+    <span class="text-lg text-gray-600">Validando email: {{ email }}</span>
+    <span class="text-sm text-gray-500 mt-2">Por favor espera...</span>
+  </div>
+
+  <!-- Mensaje de éxito -->
+  <div *ngIf="!isLoading && isSuccess" role="alert" class="alert alert-success alert-soft w-full my-10">
+    <div class="flex items-center">
+      <span class="text-2xl mr-2">✅</span>
+      <div>
+        <p class="font-semibold">¡Email verificado exitosamente!</p>
+        <p class="text-sm mt-1">Tu correo <strong>{{ email }}</strong> ha sido validado correctamente.</p>
+        <p class="text-xs text-green-600 mt-1">Ya puedes iniciar sesión en la plataforma.</p>
+      </div>
+    </div>
+    <div class="flex justify-end mt-4">
+      <button class="btn bg-emerald-500 text-white hover:bg-emerald-600" (click)="goToLogin()">
+        Iniciar sesión
+      </button>
+    </div>
+  </div>
+
+  <!-- Mensaje de error -->
+  <div *ngIf="!isLoading && !isSuccess" role="alert" class="alert alert-error alert-soft w-full my-10">
+    <div class="flex items-center">
+      <span class="text-2xl mr-2">❌</span>
+      <div>
+        <p class="font-semibold">Error en la validación</p>
+        <p class="text-sm mt-1">{{ errorMessage }}</p>
+        <p class="text-xs mt-2 text-gray-600">Email: {{ email }}</p>
+      </div>
+    </div>
+    <div class="flex justify-end gap-2 mt-4">
+      <button class="btn btn-outline hover:bg-gray-100" (click)="retryValidation()">
+        Reintentar validación
+      </button>
+      <button class="btn bg-emerald-500 text-white hover:bg-emerald-600" (click)="goToLogin()">
+        Ir al login
+      </button>
+    </div>
+  </div>
+</main>

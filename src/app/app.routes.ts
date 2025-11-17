@@ -7,6 +7,7 @@ import { Home } from './home/home';
 import { Freelancer } from './layouts/dashboard/freelancer/freelancer';
 import { AuthGuardFreelancer } from './auth/auth.guardfreelancer';
 import { AuthGuardEmployer } from './auth/auth.guardemployer';
+import { ValidationEmail } from './validation-email/validation-email';
 
 export const routes: Routes = [
   {
@@ -40,6 +41,10 @@ export const routes: Routes = [
     path: '',
     component: MainLayout, // El layout
     children: [
+      {
+        path: 'auth/validate_email/:email',
+        component: ValidationEmail,
+      },
       {
         path: 'projects',
         loadComponent: () => loadRemoteModule('mf_projects', './Projects').then((m) => m.Projects),

@@ -48,9 +48,10 @@ export class Freelancer {
   }
 
   logout() {
-    // ejemplo básico de logout
+    localStorage.removeItem('employerToken');
     localStorage.removeItem('freelancerToken');
-    // redirige al login o home
+
+    // Redirigir al home o login
     this.router.navigate(['/login']);
   }
 }

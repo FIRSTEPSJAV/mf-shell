@@ -12,8 +12,9 @@ export class AuthGuardFreelancer implements CanActivate {
   canActivate(): boolean {
     // Verificar si el token existe en el localStorage
     const token = localStorage.getItem('freelancerToken');
+    const validated = localStorage.getItem('validated');
     
-    if (token && token !== '') {
+    if (token && token !== '' && validated) {
       // Token existe, permitir acceso
       return true;
     } else {

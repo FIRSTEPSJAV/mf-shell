@@ -26,12 +26,12 @@ export class Header implements OnInit {
     const employerToken = localStorage.getItem('employerToken');
     const freelancerToken = localStorage.getItem('freelancerToken');
 
-    console.log(employerToken)
+    console.log(employerToken);
 
     if (employerToken) {
       this.isAuthenticated = true;
       this.userType = 'employer';
-      this.dashboardUrl = '/dashboard-contratista/freelancers'; // Ajusta esta URL según tu routing
+      this.dashboardUrl = '/dashboard-contratista/manage-projects'; // Ajusta esta URL según tu routing
     } else if (freelancerToken) {
       this.isAuthenticated = true;
       this.userType = 'freelancer';
@@ -49,11 +49,11 @@ export class Header implements OnInit {
     } else if (this.userType === 'freelancer') {
       localStorage.removeItem('freelancerToken');
     }
-    
+
     this.isAuthenticated = false;
     this.userType = null;
     this.dashboardUrl = '';
-    
+
     // Redirigir al home o login
     this.router.navigate(['/']);
   }
