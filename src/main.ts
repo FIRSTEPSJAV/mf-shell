@@ -20,8 +20,8 @@ function loadRemoteStyles(url: string) {
     // 2. Carga TODOS los estilos en paralelo
     await Promise.all([
       loadRemoteStyles('https://firstepscol.com/mf-chat/styles-46FMNHZE.css'),
-      loadRemoteStyles('https://firstepscol.com/mf-freelancer/styles-MTGYNCOP.css'),
-      loadRemoteStyles('https://firstepscol.com/mf-employer/styles-KT44ZYCH.css'),
+      loadRemoteStyles('https://firstepscol.com/mf-freelancer/styles-3AQVEXPK.css'),
+      loadRemoteStyles('https://firstepscol.com/mf-employer/styles-LJKD5NJZ.css'),
       loadRemoteStyles('https://firstepscol.com/mf-authentication/styles-VYHRDZ46.css'),
       loadRemoteStyles('https://firstepscol.com/mf-projects/styles-4LB6QC7T.css'),
     ]);
